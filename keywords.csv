@@ -3,8 +3,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Vulkanausbruch',de,Hazard,#4277f5,#537ee4,1,0.0513237704913331
 'Vulkan Eruption',de,Hazard,#5277f5,#537ee4,1,0.0455347121301015
 'Vulkan Warnstufe',de,Mitigation,#a24745,#a34e44,1,0.0442342149221328
-'Vulkan Aschewolke',de,Hazard,#6287f5,#537ee4,1,0.0425100615309776
 'Vulkan ausgebrochen',de,Hazard,#3267e5,#537ee4,1,0.0368716350567049
+'Vulkan Aschewolke',de,Hazard,#6287f5,#537ee4,1,0.03613355230133096
 'Vulkan Flughafen',de,Impacts,#a267e5,#a37ee4,1,0.0354663178241843
 'Vulkan Evakuierung',de,Mitigation,#a74735,#a34e44,1,0.0123177367439577
-'Vulkan Warnung',de,Mitigation,#a26745,#a37e44,1,0.0017909899185840298
+'Vulkan Warnung',de,Mitigation,#a26745,#a37e44,1,0.001790989918584
